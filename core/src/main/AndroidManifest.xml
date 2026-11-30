@@ -122,8 +122,7 @@
         <activity
             android:name=".ui.account.AccountActivity"
             android:parentActivityName=".ui.AccountsActivity"
-            android:exported="true">
-        </activity>
+            android:exported="false" />
         <activity
             android:name=".ui.account.CollectionActivity"
             android:parentActivityName=".ui.account.AccountActivity" />
@@ -142,7 +141,7 @@
 
         <activity
             android:name=".ui.webdav.WebdavMountsActivity"
-            android:exported="true"
+            android:exported="false"
             android:parentActivityName=".ui.AccountsActivity" />
         <activity
             android:name=".ui.webdav.AddWebdavMountActivity"
